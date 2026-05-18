@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "WKu9kzKJqID1hkxpXhkyv"
+uri = "file://artifacts/dohanest/public/hero.png"
+type = "image"
+title = "Doha skyline at golden hour"
+
+[[generated]]
+id = "G8Xg7feZVw5cS8cNbPQoW"
+uri = "file://artifacts/dohanest/public/coast.png"
+type = "image"
+title = "Qatar coastline aerial view"
+
+[[generated]]
+id = "GKXrIVWxFFZOXT_uWugCP"
+uri = "file://artifacts/dohanest/public/texture.png"
+type = "image"
+title = "Abstract marble gold texture"
